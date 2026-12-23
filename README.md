@@ -92,4 +92,5 @@ These constants are at the top of the sketch.
 - This is an educational prototype and is not suitable for use in a real vehicle.
 
 ## Project Picture's
-![Project circuit](C:\Users\Prapti Sutar\Videos\Esp32 Project Picture.png)
+
+![Project circuit](Esp32%20Project%20Picture.png)
